@@ -123,3 +123,66 @@ body * {
   font-size: 16px;
   line-height: 1;
 }
+
+.claro #alternador button {
+  left: calc(100% - 32px);
+}
+
+#alternador button:hover {
+  outline: 8px solid var(--cor-destaque);
+  cursor: pointer;
+}
+
+#alternador span {
+  display: block;
+  width: 64px;
+  height: 24px;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 9999px;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 0;
+}
+
+ul li a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 48px;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  text-decoration: none;
+  font-weight: 500;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+ul li a:hover {
+  background: var(--cor-superficie-destaque);
+  border: 1.5px solid var(--cor-acento);
+  color: var(--cor-texto);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-cartao);
+}
+
+ul li a:hover i {
+  color: var(--cor-acento);
+}
+
+ul li a i {
+  font-size: 24px;
+  margin-right: 12px;
+  line-height: 1;
+  transition: color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
