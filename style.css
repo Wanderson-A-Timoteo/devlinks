@@ -10,7 +10,7 @@
   --cor-acento: #c084fc;
   --fundo-gradiente: linear-gradient(135deg, #13072e 0%, #270135 50%, #0b101e 100%);
   --cor-borda: rgba(255, 255, 255, 0.25);
-  --cor-borda-avatar: rgba(192, 132, 252,0.6);
+  --cor-borda-avatar: rgba(192, 132, 252, 0.6);
   --cor-superficie: rgba(255, 255, 255, 0.06);
   --cor-superficie-destaque: rgba(192, 132, 252, 0.16);
   --cor-destaque: rgba(192, 132, 252, 0.22);
@@ -43,7 +43,7 @@ body {
 }
 
 body * {
-  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-family: "Inter", Arial, sans-serif;
   color: var(--cor-texto);
 }
 
@@ -54,7 +54,6 @@ body * {
   padding: 32px 24px;
 }
 
-/*Seção de Perfil*/
 #perfil {
   text-align: center;
   padding: 16px 24px 24px;
@@ -79,6 +78,7 @@ body * {
   font-size: 18px;
   font-weight: 600;
   line-height: 24px;
+  margin-top: 12px;
   letter-spacing: -0.01em;
 }
 
@@ -88,8 +88,8 @@ body * {
   padding: 4px 12px;
   font-size: 13px;
   font-weight: 500;
-  background: var(--cor-superficie);
   color: var(--cor-texto-secundario);
+  background: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
   border-radius: 9999px;
 }
@@ -110,12 +110,13 @@ body * {
   align-items: center;
   justify-content: center;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+
   position: absolute;
   top: 50%;
   left: 0;
   z-index: 1;
   transform: translateY(-50%);
-  transition: left 0.25s ease, background-color 0.2s ease;
+  transition: left 0.25s ease, outline 0.2s ease, background-color 0.2s ease;
 }
 
 #alternador button i {
@@ -161,6 +162,7 @@ ul li a {
   background: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
   border-radius: 12px;
+
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   text-decoration: none;
