@@ -186,3 +186,47 @@ ul li a i {
   line-height: 1;
   transition: color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
 }
+
+ul li a:hover i:not(.icone-externo) {
+  transform: translateX(2px) translateY(-2px);
+}
+
+ul li a .icone-externo {
+  position: absolute;
+  right: 20px;
+  margin-right: 0;
+  font-size: 16px;
+  opacity: 0.45;
+}
+
+ul li a:hover .icone-externo {
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+#redes-sociais {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 0;
+  font-size: 24px;
+}
+
+#redes-sociais a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+
+  transition: background 0.2s ease, transform 0.2s ease;
+  border-radius: 50%;
+}
+
+#redes-sociais a:hover {
+  background: var(--cor-destaque);
+  transform: translateY(-3px) scale(1.08);
+}
+
+#redes-sociais a:hover i {
+  color: var(--cor-acento);
+}
