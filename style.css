@@ -232,3 +232,43 @@ ul li a:hover .icone-externo {
 #redes-sociais a:hover i {
   color: var(--cor-acento);
 }
+
+footer {
+  padding: 24px 0 8px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--cor-texto-secundario);
+}
+
+footer span {
+  color: var(--cor-texto-secundario);
+}
+
+footer a {
+  padding: 4px 6px;
+  font-weight: 500;
+  color: var(--cor-acento);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+footer a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  ul li a i {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
